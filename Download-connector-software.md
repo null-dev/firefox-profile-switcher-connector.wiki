@@ -2,9 +2,9 @@ Click the link that corresponds to the operating system you are using and instal
 
 | Operating System | |
 | - | - |
-| Windows x64 | [Download](https://github.com/null-dev/firefox-profile-switcher-connector/releases/latest/download/windows-x64.msi) |
-| Linux x64 (.deb) | [Download](https://github.com/null-dev/firefox-profile-switcher-connector/releases/latest/download/linux-x64.deb) |
-| Linux x64 (.rpm) | [Download](https://github.com/null-dev/firefox-profile-switcher-connector/releases/latest/download/linux-x64.rpm) |
+| Windows (64-bit) | [Download](https://github.com/null-dev/firefox-profile-switcher-connector/releases/latest/download/windows-x64.msi) |
+| Linux (64-bit, deb) | [Download](https://github.com/null-dev/firefox-profile-switcher-connector/releases/latest/download/linux-x64.deb) |
+| Linux (64-bit, rpm) | [Download](https://github.com/null-dev/firefox-profile-switcher-connector/releases/latest/download/linux-x64.rpm) |
 
 **:warning: If the extension does not work after downloading and installing the software, please restart your browser. :warning:**
 
