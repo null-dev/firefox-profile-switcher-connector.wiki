@@ -3,6 +3,7 @@ Click the link that corresponds to the operating system you are using and instal
 | Operating System | |
 | - | - |
 | Windows (64-bit) | [Download](https://github.com/null-dev/firefox-profile-switcher-connector/releases/latest/download/windows-x64.msi) |
+| Mac OS | *Currently unsupported* |
 | Linux (64-bit, deb) | [Download](https://github.com/null-dev/firefox-profile-switcher-connector/releases/latest/download/linux-x64.deb) |
 | Linux (64-bit, rpm) | [Download](https://github.com/null-dev/firefox-profile-switcher-connector/releases/latest/download/linux-x64.rpm) |
 
