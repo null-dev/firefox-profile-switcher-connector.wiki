@@ -15,3 +15,6 @@ Click the link that corresponds to the operating system you are using and instal
 
 ## Why do I need to download this?
 Extensions are typically not allowed to manage your browser profiles in Firefox. This connector software grants the extension permissions to manage your browser profiles.
+
+## What's been changed since the last update?
+You can find the changelog [here](https://github.com/null-dev/firefox-profile-switcher-connector/releases).
